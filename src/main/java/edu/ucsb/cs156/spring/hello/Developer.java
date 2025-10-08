@@ -25,8 +25,7 @@ public class Developer {
      */
 
     public static String getGithubId() {
-        // TODO: Change this to your github id
-        return "cgaucho";
+        return "JakindaZhang";
     }
 
     /**
@@ -36,7 +35,7 @@ public class Developer {
     
     public static Team getTeam() {
         // TODO: Change this to your team name
-        Team team = new Team("f25-xx");
+        Team team = new Team("f25-XX");
         team.addMember("Alice");
         team.addMember("Bob");
         team.addMember("Chris G.");
