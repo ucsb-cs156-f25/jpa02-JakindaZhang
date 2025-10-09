@@ -35,12 +35,12 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("f25-07");
-        team.addMember("Arman S.");
-        team.addMember("Evelyn X.");
-        team.addMember("Ian S.");
-        team.addMember("Jakinda Z.");
-        team.addMember("Matthew M.");
-        team.addMember("Yuchao Z.");
+        team.addMember("SICHENG");
+        team.addMember("JAKINDA");
+        team.addMember("ARMAN EHSAN");
+        team.addMember("YUCHAO");
+        team.addMember("IAN KENTO IZUKA");
+        team.addMember("MATT ARTHUR");
         return team;
     }
 }
